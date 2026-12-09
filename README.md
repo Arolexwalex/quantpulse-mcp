@@ -1,3 +1,5 @@
+[![CI](https://github.com/Arolexwalex/quantpulse-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Arolexwalex/quantpulse-mcp/actions/workflows/ci.yml)
+
 # QuantPulse MCP - Financial Market Data & Analytics Server
 
 A Model Context Protocol (MCP) server built in Python that exposes validated market-data and return/volatility calculation tools to AI assistants and agent workflows. Designed to eliminate arithmetic guesswork, throttle repeated market-data calls via TTL caching, and reject malformed inputs before execution.
